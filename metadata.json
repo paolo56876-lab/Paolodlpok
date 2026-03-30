@@ -1,0 +1,5 @@
+{
+  "name": "Creador de Apps con IA",
+  "description": "Genera aplicaciones web en un solo archivo usando Gemini 3.1 Pro. Previsualiza, descarga o abre en una nueva pestaña.",
+  "requestFramePermissions": []
+}
